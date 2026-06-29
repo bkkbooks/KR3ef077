@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3ef077/v1
+canonical_location: https://kanripo.org/bkk/KR3ef077/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 類編傷寒活人書括指掌圖論
+  identifiers:
+    krp: KR3ef077
+  tags:
+    kr-categories: KR3ef
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ef077.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3ef077_001.yaml
+    hash: sha256:1f4dcb6cd9b0508c2658728dc49c67652a788d596fc058ee6fdf999a3751c0b5
+table_of_contents: []
+hash: sha256:2cabb0fb4a2debfb20a9476531769b988d6181901e6c580e273851fa154a452c
