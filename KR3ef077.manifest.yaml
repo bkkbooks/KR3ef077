@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ef077/v1
 canonical_location: https://kanripo.org/bkk/KR3ef077/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 類編傷寒活人書括指掌圖論
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3ef077_001.yaml
     hash: sha256:1f4dcb6cd9b0508c2658728dc49c67652a788d596fc058ee6fdf999a3751c0b5
 table_of_contents: []
-hash: sha256:2cabb0fb4a2debfb20a9476531769b988d6181901e6c580e273851fa154a452c
+hash: sha256:987fdb63703c5e569b018a8afcc3c8d79baad68598eed27aa8478baef840603a
